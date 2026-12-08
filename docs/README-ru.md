@@ -18,10 +18,10 @@ Docker-образ для запуска сервера OpenVPN. Основан �
 
 **Также доступно:**
 
+- **Книги:** [Comprehensive VPN server guide](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book.md#set-up-your-own-ipsec-vpn-openvpn-and-wireguard-server) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 - **Без Docker:** [Скрипт установки OpenVPN](https://github.com/hwdsl2/openvpn-install/blob/master/README-ru.md)
 - **VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard/blob/main/docs/README-ru.md), [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server/blob/master/README-ru.md), [Headscale](https://github.com/hwdsl2/docker-headscale/blob/main/docs/README-ru.md)
 - **AI:** [Стек ИИ на своём сервере](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md) для локальных LLM, чата, RAG, голосовых функций и инструментов ИИ
-- **Книги:** [VPN и конфиденциальность](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## Быстрый старт
 

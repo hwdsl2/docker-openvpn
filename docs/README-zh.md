@@ -18,10 +18,10 @@
 
 **另提供：**
 
+- **图书：** [VPN 服务器完整指南](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book-zh.md#搭建自己的-vpn-服务器ipsec-vpnopenvpn-与-wireguard-完整指南) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 - **不使用 Docker：** [OpenVPN 安装脚本](https://github.com/hwdsl2/openvpn-install/blob/master/README-zh.md)
 - **VPN：** [WireGuard](https://github.com/hwdsl2/docker-wireguard/blob/main/docs/README-zh.md)、[IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server/blob/master/README-zh.md)、[Headscale](https://github.com/hwdsl2/docker-headscale/blob/main/docs/README-zh.md)
 - **AI：** [自托管 AI 套件](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md)，用于本地 LLM、聊天、RAG、语音和 AI 工具
-- **图书：** [VPN 与隐私](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book-zh.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## 快速开始
 

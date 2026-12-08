@@ -18,10 +18,10 @@ Docker image to run an OpenVPN server. Based on Alpine Linux with OpenVPN and Ea
 
 **Also available:**
 
+- **Books:** [Comprehensive VPN server guide](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book.md#set-up-your-own-ipsec-vpn-openvpn-and-wireguard-server) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 - **Without Docker:** [OpenVPN install script](https://github.com/hwdsl2/openvpn-install)
 - **VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard), [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server), [Headscale](https://github.com/hwdsl2/docker-headscale)
 - **AI:** [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack) for local LLMs, chat, RAG, voice and AI tools
-- **Books:** [VPN and privacy](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/vpn-book.md) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## Quick start
 
